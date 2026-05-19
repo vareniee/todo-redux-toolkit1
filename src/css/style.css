@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f8;
+  color: #222;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 20px;
+}
+
+.todo-wrapper {
+  width: 100%;
+  max-width: 680px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  margin: 0 0 25px;
+}
+
+.addTodos {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 14px 16px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.add-btn,
+.buttons button,
+.btns button {
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.add-btn {
+  width: 52px;
+  font-size: 24px;
+  background: #222;
+  color: #fff;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.buttons button {
+  padding: 10px 16px;
+  background: #eee;
+  font-size: 14px;
+}
+
+.buttons button:hover,
+.buttons .active-filter {
+  background: #222;
+  color: #fff;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 14px;
+  margin-bottom: 12px;
+  border: 1px solid #e5e5e5;
+  border-radius: 14px;
+  background: #fafafa;
+}
+
+.card textarea {
+  flex: 1;
+  min-height: 50px;
+  resize: vertical;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 15px;
+  background: #fff;
+}
+
+.card textarea:disabled {
+  color: #222;
+  background: #f7f7f7;
+}
+
+.btns {
+  display: flex;
+  gap: 8px;
+}
+
+.btns button {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  background: #eaeaea;
+}
+
+.done-btn {
+  color: green;
+}
+
+.delete-btn {
+  color: red;
+}
+
+.completed {
+  position: absolute;
+  right: 14px;
+  bottom: -8px;
+  padding: 3px 8px;
+  border-radius: 8px;
+  background: #dff5df;
+  color: green;
+  font-size: 12px;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+}
